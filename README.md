@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261129/iiifebri/entry-news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/iiifebri/entry-news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-One image that sums up Sunday 29 November 2026 in world news: 38 verified stories across 7 regions. Three leads anchor the page — Spain's right-wing election win, the Houthis' claimed strikes on Saudi Arabia, and Myanmar's air strikes on a wedding, a school and a market — above 8 grid stories and 27 one-line briefs, with a dotted world map, a day-in-UTC timeline, and a date check that keeps out stories from other days.
+One image that sums up Sunday 29 November 2026 in world news: 38 verified stories across 11 regions. Three leads anchor the page — Spain's right-wing election win, the Houthis' claimed strikes on Saudi Arabia, and Myanmar's air strikes on a wedding, a school and a market — above 8 grid stories and 27 one-line briefs, with a day-in-numbers strip, a status pill (OFFICIAL / CONFIRMED / REPORTED / CLAIM) on every pictured story, a dotted world map, a day-in-UTC timeline, and a date check that keeps out stories from other days.
 
 ## Run it
 

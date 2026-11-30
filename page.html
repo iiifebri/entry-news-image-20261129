@@ -16,21 +16,33 @@
   .kicker .kl { color:#ba2c31; }
   .kicker .kr { color:#8a6d00; }
 
-  /* Masthead 14-94 */
-  .masthead { height:80px; background:#131f44; color:#fff; display:flex; }
+  /* Masthead 14-90 */
+  .masthead { height:76px; background:#131f44; color:#fff; display:flex; }
   .cal { width:84px; flex:none; text-align:center; border-right:1px solid rgba(255,255,255,.28); padding-top:2px; }
   .cal-nov { background:#ba2c31; color:#fff; font-size:12px; font-weight:700; letter-spacing:3px; height:18px; line-height:18px; }
-  .cal-day { font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif; font-size:38px; font-weight:700; line-height:42px; }
+  .cal-day { font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif; font-size:38px; font-weight:700; line-height:40px; }
   .cal-yr { font-size:10px; letter-spacing:2px; color:#cfd6ea; height:16px; line-height:16px; }
-  .mast-title { padding:6px 0 0 16px; }
+  .mast-title { padding:3px 0 0 16px; }
   .mast-title h1 { font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif; font-size:52px; font-weight:700; line-height:1.02; color:#fff; white-space:nowrap; }
-  .mast-title .sub { font-style:italic; font-size:13px; color:#dfe4f2; margin-top:3px; }
+  .mast-title .sub { font-style:italic; font-size:13px; color:#ff7b7b; margin-top:2px; }
 
-  /* Region bar 96-112 */
+  /* Region bar 92-108 : 11 regions, widths proportional (44px floor for 1-story regions) */
   .regions { height:16px; margin-top:2px; display:flex; font-size:9px; font-weight:700; color:#fff; }
   .regions div { text-align:center; line-height:16px; white-space:nowrap; overflow:hidden; }
-  .r-asia { background:#b594d4; } .r-europe { background:#2555a9; } .r-americas { background:#2a7b4b; }
-  .r-africa { background:#c17013; } .r-me { background:#ba2c31; } .r-oceania { background:#0e7a6e; } .r-global { background:#6b6b6b; }
+  .regions div.sm { font-size:7.5px; }
+  .r-easia { background:#6a3d9a; } .r-seasia { background:#b18cd9; } .r-sasia { background:#e67e22; }
+  .r-europe { background:#2555a9; } .r-me { background:#ba2c31; } .r-africa { background:#8c564b; }
+  .r-nam { background:#2a7b4b; } .r-latam { background:#0e7a6e; } .r-oceania { background:#5b9bd5; }
+  .r-space { background:#2e2a5a; } .r-global { background:#6b6b6b; }
+
+  /* Day in numbers strip 110-140 (rank 1 style: red numbers on white) */
+  .numbers { height:30px; margin-top:2px; display:flex; background:#fff;
+    border-top:1px solid #d8d0bd; border-bottom:1px solid #d8d0bd; }
+  .numbers .ntitle { width:92px; flex:none; display:flex; align-items:center; justify-content:center;
+    text-align:center; color:#ba2c31; font-weight:700; font-size:8px; line-height:10px; letter-spacing:.5px; }
+  .numbers .ncell { flex:1; text-align:center; border-left:1px solid #e5ddc8; padding-top:2px; overflow:hidden; }
+  .numbers .n { font-size:18px; font-weight:700; color:#ba2c31; line-height:19px; white-space:nowrap; }
+  .numbers .nl { font-size:8px; color:#333; line-height:9px; letter-spacing:.3px; white-space:nowrap; }
 
   /* UTC strip 114-150 */
   .utc { height:36px; margin-top:2px; display:flex; border-top:1px solid #d8d0bd; border-bottom:1px solid #d8d0bd; }
@@ -40,13 +52,13 @@
   .utc .lab.small { font-size:7.5px; letter-spacing:.5px; }
   .utc .txt { font-size:9px; line-height:11px; margin-top:1px; }
 
-  /* Leads 152-432 */
-  .leads { height:280px; margin-top:2px; display:flex; gap:8px; }
+  /* Leads 142-414 */
+  .leads { height:272px; margin-top:2px; display:flex; gap:8px; }
   .lead { flex:none; }
   .lead1 { width:396px; } .lead2, .lead3 { width:296px; }
   .art { position:relative; overflow:hidden; border:1px solid #c9c2ae; background:#ddd; }
   .art svg { width:100%; height:100%; display:block; }
-  .lead .art { height:148px; }
+  .lead .art { height:142px; }
   .pill { position:absolute; top:6px; left:6px; padding:4px 8px; font-weight:700; font-size:13px; line-height:1.1; }
   .pill.red { background:#ba2c31; color:#fff; }
   .pill.yellow { background:#fad03f; color:#131f44; }
@@ -60,49 +72,59 @@
   .caption { font-size:8px; letter-spacing:1px; color:#555; margin-top:3px; height:10px; white-space:nowrap; overflow:hidden; }
   .kick { display:flex; justify-content:space-between; font-size:10px; font-weight:700; margin-top:3px; height:13px; white-space:nowrap; }
   .kick .src { color:#111; font-weight:700; }
-  .rk-asia { color:#6b4a9e; } .rk-europe { color:#2555a9; } .rk-americas { color:#2a7b4b; }
-  .rk-africa { color:#a35c0e; } .rk-me { color:#ba2c31; } .rk-oceania { color:#0e7a6e; } .rk-global { color:#555; }
+  .rk-easia { color:#6a3d9a; } .rk-seasia { color:#7e57c2; } .rk-sasia { color:#c96a12; }
+  .rk-europe { color:#2555a9; } .rk-me { color:#ba2c31; } .rk-africa { color:#8c564b; }
+  .rk-nam { color:#2a7b4b; } .rk-latam { color:#0e7a6e; } .rk-oceania { color:#3a7bbf; }
+  .rk-space { color:#2e2a5a; } .rk-global { color:#555; }
+  /* Status pill (HOW SURE) inline in the kicker row */
+  .st { display:inline-block; padding:1px 5px; font-size:8px; font-weight:700; color:#fff;
+    margin-left:5px; vertical-align:1px; letter-spacing:.5px; }
+  .st-off { background:#131f44; } .st-conf { background:#1e7a34; }
+  .st-rep { background:#8a6d00; } .st-claim { background:#ba2c31; }
   .head { font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif; font-weight:700; font-size:21px; line-height:1.12; margin-top:2px; }
   .lead1 .head { font-size:22px; }
   .deck { font-size:10.5px; line-height:1.35; color:#222; margin-top:3px; }
 
   /* Grid */
   .grid { display:flex; gap:8px; margin-top:2px; }
-  .grid1 { height:200px; }
+  .grid1 { height:180px; }
   .grid2 { height:154px; }
   .gcard { width:245px; flex:none; }
-  .grid1 .art { height:84px; }
-  .grid2 .art { height:78px; }
-  .gcard .kick { font-size:9.5px; margin-top:4px; height:12px; }
+  .grid1 .art { height:82px; }
+  .grid2 .art { height:76px; }
+  .gcard .kick { font-size:9px; margin-top:4px; height:12px; }
+  .gcard .st { font-size:7.5px; padding:1px 4px; }
   .grid2 .gcard .kick { margin-top:2px; }
   .g-head { font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif; font-weight:700; font-size:15px; line-height:1.15; margin-top:2px; }
   .g-deck { font-size:10px; line-height:1.3; color:#222; margin-top:2px; }
   .grid2 .g-deck { font-size:9.5px; line-height:1.25; }
   .grid1 .g-deck { line-height:1.45; }
 
-  /* Bottom 792-950 */
-  .bottom { height:158px; margin-top:2px; display:flex; gap:8px; }
+  /* Bottom 776-930 */
+  .bottom { height:154px; margin-top:2px; display:flex; gap:8px; }
   .map { width:281px; flex:none; }
   .briefs { flex:1; }
   .sec-title { font-size:10px; font-weight:700; letter-spacing:1px; height:13px; }
   .map svg { display:block; }
   .legend { margin-top:2px; }
-  .legend .lrow { display:flex; gap:10px; height:12px; align-items:center; font-size:7.5px; font-weight:700; color:#333; }
-  .legend .chip { display:inline-block; width:8px; height:8px; margin-right:3px; vertical-align:-1px; }
+  .legend .lrow { display:flex; gap:10px; height:11px; align-items:center; font-size:7.5px; font-weight:700; color:#333; }
+  .legend .lrow b { font-weight:700; }
   .mapnote { font-size:7.5px; color:#666; margin-top:2px; }
   .bcols { display:flex; gap:8px; margin-top:1px; }
   .bcol { flex:1; }
-  .brief { font-size:8.5px; line-height:14px; color:#111; white-space:nowrap; overflow:hidden; }
+  .brief { font-size:8.5px; line-height:13.5px; color:#111; white-space:nowrap; overflow:hidden; }
   .brief .b2 { color:#555; }
+  .brief .bsrc { color:#555; }
 
-  /* DATE CHECK 955-995 */
-  .datecheck { height:40px; margin-top:5px; border:1.5px solid #ba2c31; padding:3px 8px;
+  /* DATE CHECK 932-970 */
+  .datecheck { height:38px; margin-top:2px; border:1.5px solid #ba2c31; padding:3px 8px;
     font-size:9px; line-height:11px; color:#111; overflow:hidden; }
   .datecheck b.t { color:#ba2c31; }
 
-  /* Footer 1000-1020 */
-  .footer { height:20px; margin-top:5px; display:flex; justify-content:space-between; align-items:center;
-    font-size:8px; color:#666; }
+  /* Footer 972-1002 */
+  .footer { height:30px; margin-top:5px; font-size:8px; color:#666; }
+  .footer div { height:14px; line-height:14px; white-space:nowrap; overflow:hidden; }
+  .footer b { color:#111; }
 </style>
 </head>
 <body>
@@ -111,7 +133,7 @@
   <!-- Kicker 0-14 -->
   <div class="kicker">
     <span class="kl">THE DAY IN WORLD NEWS</span>
-    <span class="kr">38 STORIES &middot; 7 REGIONS &middot; 11 DRAWN &middot; ONE PAGE</span>
+    <span class="kr">38 STORIES &middot; 11 REGIONS &middot; 11 DRAWN &middot; ONE PAGE</span>
   </div>
 
   <!-- Masthead 14-94 -->
@@ -123,55 +145,69 @@
     </div>
     <div class="mast-title">
       <h1>Sunday 29 November 2026</h1>
-      <div class="sub">Everything on this page happened, or was first reported, on Sunday 29 November 2026.</div>
+      <div class="sub">Spain turns right, Houthis say they hit Jeddah, Myanmar strikes kill dozens.</div>
     </div>
   </div>
 
-  <!-- Region bar 96-112 : widths proportional to story counts (total 38) -->
+  <!-- Region bar : 11 regions, widths proportional (44px floor for 1-story regions), total 38 -->
   <div class="regions">
-    <div class="r-asia" style="width:185px">ASIA 7</div>
-    <div class="r-europe" style="width:291px">EUROPE 11</div>
-    <div class="r-americas" style="width:291px">AMERICAS 11</div>
-    <div class="r-africa" style="width:26px; font-size:8px">AFR 1</div>
-    <div class="r-me" style="width:132px">MIDDLE EAST 5</div>
-    <div class="r-oceania" style="width:26px; font-size:8px">OCE 1</div>
-    <div class="r-global" style="width:53px">GLOBAL 2</div>
+    <div class="r-easia sm" style="width:44px">E. ASIA 1</div>
+    <div class="r-seasia sm" style="width:44px">SE ASIA 1</div>
+    <div class="r-sasia" style="width:69px">S. ASIA 3</div>
+    <div class="r-europe" style="width:254px">EUROPE 11</div>
+    <div class="r-me" style="width:139px">MIDDLE EAST 6</div>
+    <div class="r-africa sm" style="width:44px">AFRICA 1</div>
+    <div class="r-nam" style="width:162px">N. AMERICA 7</div>
+    <div class="r-latam" style="width:116px">LATIN AMERICA 5</div>
+    <div class="r-oceania sm" style="width:44px">OCEANIA 1</div>
+    <div class="r-space sm" style="width:44px">SPACE 1</div>
+    <div class="r-global sm" style="width:44px">GLOBAL 1</div>
+  </div>
+
+  <!-- THE DAY IN NUMBERS : 6 headline numbers, all verified in the research -->
+  <div class="numbers">
+    <div class="ntitle">THE DAY IN<br>NUMBERS</div>
+    <div class="ncell"><div class="n">134</div><div class="nl">PP SEATS, SPAIN*</div></div>
+    <div class="ncell"><div class="n">1,017</div><div class="nl">DRONES MOSCOW CLAIMS</div></div>
+    <div class="ncell"><div class="n">21</div><div class="nl">KILLED AT WEDDING</div></div>
+    <div class="ncell"><div class="n">~2,000</div><div class="nl">MIGRANTS REACH CRETE</div></div>
+    <div class="ncell"><div class="n">6,025</div><div class="nl">EBOLA DEATHS, CONGO</div></div>
+    <div class="ncell"><div class="n">5.0</div><div class="nl">LA QUAKE MAGNITUDE</div></div>
   </div>
 
   <!-- THE DAY IN UTC 114-150 -->
   <div class="utc">
     <div class="cell">
-      <div class="lab small">THE DAY IN UTC</div>
       <div class="lab">OVERNIGHT</div>
-      <div class="txt">Drones over Ukraine; 1,017 claimed downed</div>
+      <div class="txt">Drones over Ukraine; 1,017 claimed downed (6)</div>
     </div>
     <div class="cell">
       <div class="lab">02:00 UTC</div>
-      <div class="txt">LA quake: magnitude 5.0 off Manhattan Beach</div>
+      <div class="txt">LA quake: magnitude 5.0 off Manhattan Beach (5)</div>
     </div>
     <div class="cell">
       <div class="lab">MORNING</div>
-      <div class="txt">Spain votes in general election</div>
+      <div class="txt">Spain votes in general election (1)</div>
     </div>
     <div class="cell">
       <div class="lab">MIDDAY</div>
-      <div class="txt">Swiss vote on easing arms exports</div>
+      <div class="txt">Swiss vote on easing arms exports (12)</div>
     </div>
     <div class="cell">
       <div class="lab">AFTERNOON</div>
-      <div class="txt">Taiwan count ends: KMT 11, DPP 10</div>
+      <div class="txt">Taiwan count ends: KMT 11, DPP 10 (11)</div>
     </div>
     <div class="cell">
       <div class="lab">EVENING</div>
-      <div class="txt">S&aacute;nchez concedes defeat in Spain</div>
+      <div class="txt">S&aacute;nchez concedes defeat in Spain (1)</div>
     </div>
     <div class="cell">
       <div class="lab">19:20 UTC</div>
-      <div class="txt">France beat Springboks 40-34</div>
+      <div class="txt">France beat Springboks 40-34 (23)</div>
     </div>
     <div class="cell">
       <div class="lab">21:25 UTC</div>
-      <div class="txt">Houthis say they hit Jeddah port</div>
+      <div class="txt">Houthis say they hit Jeddah port (2)</div>
     </div>
   </div>
 
@@ -190,15 +226,18 @@
           <path d="M118,140 A80,80 0 0 1 278,140" stroke="#2a7b4b" stroke-width="11" fill="none"/>
           <!-- seat dots on arcs -->
           <g fill="#fff">
-            <circle cx="84" cy="96" r="4"/><circle cx="128" cy="62" r="4"/><circle cx="198" cy="46" r="4"/><circle cx="268" cy="62" r="4"/><circle cx="312" cy="96" r="4"/>
-            <circle cx="108" cy="86" r="4"/><circle cx="152" cy="52" r="4"/><circle cx="198" cy="44" r="4"/><circle cx="244" cy="52" r="4"/><circle cx="288" cy="86" r="4"/>
+            <circle cx="84" cy="96" r="4"/><circle cx="128" cy="62" r="4"/><circle cx="268" cy="62" r="4"/><circle cx="312" cy="96" r="4"/>
+            <circle cx="108" cy="86" r="4"/><circle cx="152" cy="52" r="4"/><circle cx="244" cy="52" r="4"/><circle cx="288" cy="86" r="4"/>
             <circle cx="140" cy="92" r="4"/><circle cx="172" cy="70" r="4"/><circle cx="198" cy="64" r="4"/><circle cx="224" cy="70" r="4"/><circle cx="256" cy="92" r="4"/>
           </g>
+          <!-- combined total inside the hemicycle -->
+          <text x="198" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#131f44">187</text>
+          <text x="198" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="#131f44">MAJORITY 176</text>
           <!-- podium -->
           <rect x="178" y="104" width="40" height="36" fill="#6b4a2a"/>
           <rect x="174" y="100" width="48" height="6" fill="#8a6238"/>
-          <line x1="192" y1="100" x2="186" y2="88" stroke="#333" stroke-width="2"/>
-          <circle cx="186" cy="87" r="3" fill="#333"/>
+          <line x1="192" y1="100" x2="188" y2="92" stroke="#333" stroke-width="2"/>
+          <circle cx="188" cy="91" r="3" fill="#333"/>
           <!-- ballot box -->
           <rect x="34" y="96" width="62" height="44" fill="#fff" stroke="#999"/>
           <rect x="46" y="104" width="38" height="5" fill="#131f44"/>
@@ -213,11 +252,11 @@
           <circle cx="120" cy="130" r="4" fill="#333"/><rect x="117" y="134" width="6" height="10" fill="#2555a9"/>
           <circle cx="276" cy="130" r="4" fill="#333"/><rect x="273" y="134" width="6" height="10" fill="#ba2c31"/>
         </svg>
-        <div class="pill navy big">PP 134 &middot; PSOE 115 &middot; VOX 53</div>
+        <div class="pill navy big" style="font-size:16px">PP 134 &middot; PSOE 115 &middot; VOX 53</div>
         <div class="pill yellow sub">PROVISIONAL &middot; ~92% COUNTED</div>
       </div>
       <div class="caption">MADRID &middot; GENERAL ELECTION &middot; CONGRESS OF DEPUTIES</div>
-      <div class="kick rk-europe"><span>1 &middot; EUROPE &middot; SPAIN VOTES</span><span class="src">REUTERS &middot; AP</span></div>
+      <div class="kick rk-europe"><span>1 &middot; EUROPE &middot; SPAIN VOTES <b class="st st-conf">CONFIRMED</b></span><span class="src">REUTERS &middot; AP</span></div>
       <div class="head">Spain turns right: PP and Vox win 187 seats as S&aacute;nchez concedes</div>
       <div class="deck">PP takes 134 seats in a provisional count, Vox 53 &mdash; 187 combined, past the 176 majority. S&aacute;nchez concedes after eight years in office.</div>
     </div>
@@ -260,7 +299,7 @@
         <div class="pill white sub">2 GAS PLANTS &middot; PAKISTAN SENDS TROOPS</div>
       </div>
       <div class="caption">RED SEA &middot; JEDDAH &middot; EASTERN PROVINCE</div>
-      <div class="kick rk-me"><span>2 &middot; MIDDLE EAST &middot; RED SEA</span><span class="src">BBC &middot; REUTERS</span></div>
+      <div class="kick rk-me"><span>2 &middot; MIDDLE EAST &middot; RED SEA <b class="st st-claim">CLAIM</b></span><span class="src">BBC &middot; REUTERS</span></div>
       <div class="head">Houthis say they hit Jeddah port and Saudi gas plants</div>
       <div class="deck">Houthis claim attacks on Jeddah and two gas plants. Pakistan sends troops to defend the kingdom.</div>
     </div>
@@ -308,7 +347,7 @@
         <div class="pill white sub">SCHOOL 20+ &middot; MRAUK-U 10+</div>
       </div>
       <div class="caption">MOE BYE &middot; IN YON &middot; MRAUK-U &middot; MYANMAR</div>
-      <div class="kick rk-asia"><span>3 &middot; ASIA &middot; MYANMAR</span><span class="src">BBC &middot; AL JAZEERA</span></div>
+      <div class="kick rk-seasia"><span>3 &middot; SE ASIA &middot; MYANMAR <b class="st st-conf">CONFIRMED</b></span><span class="src">BBC &middot; AL JAZEERA</span></div>
       <div class="head">Myanmar strikes kill dozens at a wedding and a school</div>
       <div class="deck">At least 21 died at a wedding in Moe Bye, at least 20 at a school in In Yon, and 10+ in Mrauk-U, rescuers say.</div>
     </div>
@@ -341,9 +380,9 @@
         <div class="pill navy big">NO DEAL</div>
         <div class="pill yellow sub">2-HOUR TALKS</div>
       </div>
-      <div class="kick rk-me"><span>4 &middot; MIDDLE EAST &middot; UNITY TALKS</span><span class="src">BBC &middot; AP</span></div>
+      <div class="kick rk-me"><span>4 &middot; MIDDLE EAST <b class="st st-conf">CONFIRMED</b></span><span class="src">BBC &middot; AP</span></div>
       <div class="g-head">Israel unity talks end with no deal</div>
-      <div class="g-deck">Netanyahu and Eisenkot meet two hours in Tel Aviv and fail to bridge &ldquo;substantial differences&rdquo;; no further meeting is planned.</div>
+      <div class="g-deck">Netanyahu and Eisenkot meet for two hours in Tel Aviv and fail to bridge &ldquo;substantial differences.&rdquo;</div>
     </div>
 
     <!-- #5 LA earthquake -->
@@ -362,15 +401,15 @@
           <path d="M120,70 Q145,64 170,70 T220,70 T245,70" stroke="#7fb0d8" stroke-width="2" fill="none"/>
           <!-- crack zigzag on the road -->
           <path d="M10,40 L30,46 L48,40 L66,48 L84,42" stroke="#333" stroke-width="2.5" fill="none"/>
-          <!-- seismograph line -->
-          <path d="M150,30 L160,30 L164,18 L170,40 L176,26 L182,30 L210,30" stroke="#ba2c31" stroke-width="2" fill="none"/>
+          <!-- seismograph line (kept clear of the MAGNITUDE pill) -->
+          <path d="M150,46 L160,46 L164,34 L170,50 L176,42 L182,46 L212,46" stroke="#ba2c31" stroke-width="2" fill="none"/>
         </svg>
         <div class="pill blue big">MAGNITUDE 5.0</div>
         <div class="pill white sub">40+ AFTERSHOCKS</div>
       </div>
-      <div class="kick rk-americas"><span>5 &middot; AMERICAS &middot; EARTHQUAKE</span><span class="src">BBC &middot; AP</span></div>
+      <div class="kick rk-nam"><span>5 &middot; N. AMERICA <b class="st st-off">OFFICIAL</b></span><span class="src">BBC &middot; AP</span></div>
       <div class="g-head">Magnitude 5.0 quake shakes Los Angeles</div>
-      <div class="g-deck">The quake off Manhattan Beach on Saturday local time halted a Delta landing at LAX; 40+ aftershocks followed. No major injuries.</div>
+      <div class="g-deck">Off Manhattan Beach on Saturday local time, it halted a Delta landing at LAX; 40+ aftershocks.</div>
     </div>
 
     <!-- #6 Ukraine drones -->
@@ -396,9 +435,9 @@
         <div class="pill blue big">1,017 CLAIMED</div>
         <div class="pill white sub">MOSCOW SAYS</div>
       </div>
-      <div class="kick rk-europe"><span>6 &middot; EUROPE &middot; DRONES</span><span class="src">AP &middot; REUTERS</span></div>
+      <div class="kick rk-europe"><span>6 &middot; EUROPE <b class="st st-claim">CLAIM</b></span><span class="src">AP &middot; REUTERS</span></div>
       <div class="g-head">Strikes kill at least 4; Moscow claims 1,017 drones</div>
-      <div class="g-deck">One killed in Odesa as a drone hit a 14-storey block; a mother died in Zaporizhzhia. Both sides&rsquo; drone counts are unverified.</div>
+      <div class="g-deck">One killed in Odesa as a drone hit a 14-storey block; a mother died in Zaporizhzhia.</div>
     </div>
 
     <!-- #7 Crete migrants -->
@@ -426,44 +465,56 @@
         <div class="pill navy big">~2,000 ARRIVE</div>
         <div class="pill yellow sub">SINCE FRIDAY</div>
       </div>
-      <div class="kick rk-europe"><span>7 &middot; EUROPE &middot; CRETE</span><span class="src">BBC &middot; AL JAZEERA</span></div>
+      <div class="kick rk-europe"><span>7 &middot; EUROPE <b class="st st-conf">CONFIRMED</b></span><span class="src">BBC &middot; AL JAZEERA</span></div>
       <div class="g-head">About 2,000 migrants reach Crete by boat since Friday</div>
-      <div class="g-deck">Greek officials call it the toughest weekend of the year; over 1,000 rescued in 48 hours, two bodies found off Gavdos.</div>
+      <div class="g-deck">Toughest weekend of the year, Greek officials say; 1,000+ rescued in 48 hours.</div>
     </div>
   </div>
 
   <!-- GRID ROW 2 (cards 8-11) 636-790 -->
   <div class="grid grid2">
 
-    <!-- #8 Duterte ICC -->
+    <!-- #8 Minneapolis Uber driver (cadangan C2; Duterte pindah ke DATE CHECK) -->
     <div class="gcard">
       <div class="art">
         <svg viewBox="0 0 245 84" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-          <rect x="0" y="0" width="245" height="84" fill="#e8e2d0"/>
-          <rect x="0" y="70" width="245" height="14" fill="#b09a5a"/>
-          <!-- courthouse -->
-          <polygon points="70,14 175,14 160,30 85,30" fill="#d8c49a" stroke="#999"/>
-          <rect x="80" y="30" width="85" height="40" fill="#f4efe2" stroke="#999"/>
-          <rect x="90" y="40" width="8" height="30" fill="#c9b18a"/><rect x="108" y="40" width="8" height="30" fill="#c9b18a"/>
-          <rect x="126" y="40" width="8" height="30" fill="#c9b18a"/><rect x="144" y="40" width="8" height="30" fill="#c9b18a"/>
-          <circle cx="122" cy="22" r="5" fill="#ba2c31"/>
-          <!-- scales of justice -->
-          <line x1="205" y1="20" x2="205" y2="56" stroke="#333" stroke-width="2"/>
-          <line x1="188" y1="28" x2="222" y2="28" stroke="#333" stroke-width="2"/>
-          <path d="M188,28 L182,42 L194,42 Z" fill="#c17013"/>
-          <path d="M222,28 L216,42 L228,42 Z" fill="#c17013"/>
-          <rect x="196" y="56" width="18" height="4" fill="#333"/>
-          <!-- flags -->
-          <line x1="30" y1="30" x2="30" y2="70" stroke="#555" stroke-width="2"/>
-          <rect x="30" y="30" width="22" height="13" fill="#fff" stroke="#2555a9"/>
-          <polygon points="35,33 41,39 37,39 43,33 39,33" fill="#2555a9"/>
+          <rect x="0" y="0" width="245" height="84" fill="#dcebf7"/>
+          <!-- city buildings -->
+          <rect x="0" y="22" width="52" height="40" fill="#8fa3b8"/>
+          <rect x="8" y="30" width="8" height="8" fill="#f6f1e7"/><rect x="24" y="30" width="8" height="8" fill="#f6f1e7"/>
+          <rect x="8" y="44" width="8" height="8" fill="#f6f1e7"/><rect x="24" y="44" width="8" height="8" fill="#f6f1e7"/>
+          <rect x="58" y="10" width="46" height="52" fill="#6b7fa3"/>
+          <rect x="66" y="18" width="9" height="9" fill="#f6f1e7"/><rect x="84" y="18" width="9" height="9" fill="#f6f1e7"/>
+          <rect x="66" y="34" width="9" height="9" fill="#f6f1e7"/><rect x="84" y="34" width="9" height="9" fill="#f6f1e7"/>
+          <rect x="196" y="24" width="49" height="38" fill="#8fa3b8"/>
+          <rect x="204" y="32" width="8" height="8" fill="#f6f1e7"/><rect x="222" y="32" width="8" height="8" fill="#f6f1e7"/>
+          <rect x="204" y="46" width="8" height="8" fill="#f6f1e7"/><rect x="222" y="46" width="8" height="8" fill="#f6f1e7"/>
+          <!-- sidewalk + road -->
+          <rect x="0" y="58" width="245" height="4" fill="#c9b18a"/>
+          <rect x="0" y="62" width="245" height="22" fill="#5a5a5a"/>
+          <line x1="0" y1="74" x2="245" y2="74" stroke="#fad03f" stroke-width="2" stroke-dasharray="10 8"/>
+          <!-- car : sedan, cabin + windows clear of both pills (roof y45, car starts x100) -->
+          <path d="M100,70 L100,60 Q100,57 104,57 L114,57 L120,47 Q121,45 124,45 L150,45 Q153,45 154,47 L160,57 L180,57 Q186,57 186,61 L186,70 Q186,72 184,72 L102,72 Q100,72 100,70 Z" fill="#f4efe2" stroke="#999"/>
+          <polygon points="122,49 134,49 134,56 120,56" fill="#7fb0d8"/>
+          <polygon points="137,49 149,49 152,56 137,56" fill="#7fb0d8"/>
+          <line x1="135.5" y1="49" x2="135.5" y2="56" stroke="#999" stroke-width="1"/>
+          <line x1="136" y1="58" x2="136" y2="70" stroke="#999" stroke-width="1"/>
+          <rect x="142" y="62" width="7" height="2" fill="#999"/>
+          <circle cx="184" cy="63" r="2.5" fill="#fad03f"/>
+          <rect x="100" y="62" width="3" height="4" fill="#ba2c31"/>
+          <circle cx="118" cy="70" r="5.5" fill="#222"/><circle cx="168" cy="70" r="5.5" fill="#222"/>
+          <circle cx="118" cy="70" r="2" fill="#999"/><circle cx="168" cy="70" r="2" fill="#999"/>
+          <!-- streetlight (moved x182 -> x205 so it clears the sedan's front) -->
+          <line x1="205" y1="62" x2="205" y2="30" stroke="#333" stroke-width="2"/>
+          <line x1="205" y1="30" x2="195" y2="30" stroke="#333" stroke-width="2"/>
+          <circle cx="193" cy="32" r="3" fill="#fad03f"/>
         </svg>
-        <div class="pill navy big">TRIAL OPENS MON</div>
-        <div class="pill yellow sub">FIRST EX-LEADER</div>
+        <div class="pill navy big">DRIVER DIES</div>
+        <div class="pill white sub">MINNEAPOLIS</div>
       </div>
-      <div class="kick rk-asia"><span>8 &middot; ASIA &middot; ICC TRIAL</span><span class="src">BBC &middot; AP</span></div>
-      <div class="g-head">Duterte&rsquo;s historic ICC trial opens on Monday</div>
-      <div class="g-deck">The ex-president, 81, is the first former head of state tried at the ICC over the drug war.</div>
+      <div class="kick rk-nam"><span>8 &middot; N. AMERICA &middot; MINNEAPOLIS <b class="st st-rep">REPORTED</b></span><span class="src">AP</span></div>
+      <div class="g-head">Somali-American Uber driver dies after Minneapolis attack</div>
+      <div class="g-deck">The Somali-American driver died after an attack in Minneapolis, AP reports.</div>
     </div>
 
     <!-- #9 Mike Love -->
@@ -492,7 +543,7 @@
         <div class="pill navy big">AGED 85</div>
         <div class="pill white sub">BEACH BOYS</div>
       </div>
-      <div class="kick rk-americas"><span>9 &middot; AMERICAS &middot; OBITUARY</span><span class="src">BBC &middot; AP</span></div>
+      <div class="kick rk-nam"><span>9 &middot; N. AMERICA <b class="st st-conf">CONFIRMED</b></span><span class="src">BBC &middot; AP</span></div>
       <div class="g-head">Beach Boys co-founder Mike Love dies aged 85</div>
       <div class="g-deck">Love co-wrote &ldquo;California Girls&rdquo; and sang &ldquo;Good Vibrations&rdquo;; he died at home in Malibu.</div>
     </div>
@@ -518,7 +569,7 @@
         <div class="pill red big">6,025 DEAD</div>
         <div class="pill white sub">WORST OUTBREAK</div>
       </div>
-      <div class="kick rk-africa"><span>10 &middot; AFRICA &middot; EBOLA</span><span class="src">AL JAZEERA &middot; REUTERS</span></div>
+      <div class="kick rk-africa"><span>10 &middot; AFRICA <b class="st st-off">OFFICIAL</b></span><span class="src">AL JAZEERA &middot; REUTERS</span></div>
       <div class="g-head">Ebola deaths pass 6,000 in DR Congo&rsquo;s worst outbreak</div>
       <div class="g-deck">Government data counts 6,025 deaths and 12,254 cases across eight provinces.</div>
     </div>
@@ -544,9 +595,9 @@
         <div class="pill navy big">KMT 11 &middot; DPP 10</div>
         <div class="pill yellow sub">NUCLEAR VOTE PASSES</div>
       </div>
-      <div class="kick rk-asia"><span>11 &middot; ASIA &middot; TAIWAN VOTES</span><span class="src">BBC &middot; AP</span></div>
+      <div class="kick rk-easia"><span>11 &middot; E. ASIA <b class="st st-conf">CONFIRMED</b></span><span class="src">BBC &middot; AP</span></div>
       <div class="g-head">Taiwan opposition holds Taipei; nuclear vote passes</div>
-      <div class="g-deck">KMT takes 11 of 22 mayoral seats, DPP 10, one independent. Beijing: reunification unstoppable.</div>
+      <div class="g-deck">Reported Sunday: KMT 11 of 22 seats, DPP 10, one independent. Beijing: reunification unstoppable.</div>
     </div>
   </div>
 
@@ -570,72 +621,76 @@
         <path d="M232,44 L240,42 L242,48 L234,50 Z" fill="url(#dots)"/>
         <path d="M244,52 L252,50 L254,56 L246,58 Z" fill="url(#dots)"/>
         <path d="M220,70 L246,68 L256,76 L246,86 L224,84 L216,76 Z" fill="url(#dots)"/>
-        <!-- pins 1-11, coloured by region -->
+        <!-- pins 1-11, coloured by region (one region = one colour) -->
         <g font-family="Arial,sans-serif" font-size="6.5" font-weight="700" text-anchor="middle">
           <circle cx="140" cy="30" r="5" fill="#2555a9" stroke="#fff" stroke-width="1"/><text x="140" y="32.5" fill="#fff">1</text>
           <circle cx="188" cy="48" r="5" fill="#ba2c31" stroke="#fff" stroke-width="1"/><text x="188" y="50.5" fill="#fff">2</text>
-          <circle cx="216" cy="44" r="5" fill="#9a7fc9" stroke="#fff" stroke-width="1"/><text x="216" y="46.5" fill="#fff">3</text>
+          <circle cx="216" cy="44" r="5" fill="#7e57c2" stroke="#fff" stroke-width="1"/><text x="216" y="46.5" fill="#fff">3</text>
           <circle cx="176" cy="36" r="5" fill="#ba2c31" stroke="#fff" stroke-width="1"/><text x="176" y="38.5" fill="#fff">4</text>
           <circle cx="46" cy="30" r="5" fill="#2a7b4b" stroke="#fff" stroke-width="1"/><text x="46" y="32.5" fill="#fff">5</text>
           <circle cx="166" cy="16" r="5" fill="#2555a9" stroke="#fff" stroke-width="1"/><text x="166" y="18.5" fill="#fff">6</text>
           <circle cx="158" cy="40" r="5" fill="#2555a9" stroke="#fff" stroke-width="1"/><text x="158" y="42.5" fill="#fff">7</text>
-          <circle cx="242" cy="50" r="5" fill="#9a7fc9" stroke="#fff" stroke-width="1"/><text x="242" y="52.5" fill="#fff">8</text>
-          <circle cx="64" cy="44" r="5" fill="#2a7b4b" stroke="#fff" stroke-width="1"/><text x="64" y="46.5" fill="#fff">9</text>
-          <circle cx="150" cy="62" r="5" fill="#c17013" stroke="#fff" stroke-width="1"/><text x="150" y="64.5" fill="#fff">10</text>
-          <circle cx="228" cy="28" r="5" fill="#9a7fc9" stroke="#fff" stroke-width="1"/><text x="228" y="30.5" fill="#fff">11</text>
+          <circle cx="62" cy="22" r="5" fill="#2a7b4b" stroke="#fff" stroke-width="1"/><text x="62" y="24.5" fill="#fff">8</text>
+          <circle cx="54" cy="40" r="5" fill="#2a7b4b" stroke="#fff" stroke-width="1"/><text x="54" y="42.5" fill="#fff">9</text>
+          <circle cx="150" cy="62" r="5" fill="#8c564b" stroke="#fff" stroke-width="1"/><text x="150" y="64.5" fill="#fff">10</text>
+          <circle cx="228" cy="28" r="5" fill="#6a3d9a" stroke="#fff" stroke-width="1"/><text x="228" y="30.5" fill="#fff">11</text>
         </g>
       </svg>
       <div class="legend">
         <div class="lrow">
-          <span><i class="chip" style="background:#b594d4"></i>ASIA</span>
-          <span><i class="chip" style="background:#2555a9"></i>EUROPE</span>
-          <span><i class="chip" style="background:#2a7b4b"></i>AMERICAS</span>
-          <span><i class="chip" style="background:#c17013"></i>AFRICA</span>
+          <span><b style="color:#2555a9">1</b> Spain</span>
+          <span><b style="color:#ba2c31">2</b> Jeddah</span>
+          <span><b style="color:#7e57c2">3</b> Myanmar</span>
+          <span><b style="color:#ba2c31">4</b> Israel</span>
+          <span><b style="color:#2a7b4b">5</b> LA</span>
+          <span><b style="color:#2555a9">6</b> Ukraine</span>
         </div>
         <div class="lrow">
-          <span><i class="chip" style="background:#ba2c31"></i>MIDDLE EAST</span>
-          <span><i class="chip" style="background:#0e7a6e"></i>OCEANIA</span>
-          <span><i class="chip" style="background:#6b6b6b"></i>GLOBAL</span>
+          <span><b style="color:#2555a9">7</b> Crete</span>
+          <span><b style="color:#2a7b4b">8</b> Minneapolis</span>
+          <span><b style="color:#2a7b4b">9</b> Malibu</span>
+          <span><b style="color:#8c564b">10</b> Congo</span>
+          <span><b style="color:#6a3d9a">11</b> Taiwan</span>
         </div>
       </div>
-      <div class="mapnote">Numbered pins: stories 1&ndash;11 &middot; dots: briefs</div>
+      <div class="mapnote">Pins match the picture numbers &middot; dots: briefs</div>
     </div>
 
     <div class="briefs">
       <div class="sec-title">ALSO ON SUNDAY 29 NOVEMBER</div>
       <div class="bcols">
         <div class="bcol">
-          <div class="brief"><b>12 Swiss:</b> arms-export vote; polls back yes</div>
-          <div class="brief"><b>13 Houthi:</b> threaten all Saudi Red Sea ports</div>
-          <div class="brief"><b>14 Gaza:</b> MSF clinic strike kills 2 guards<br><span class="b2">UN &ldquo;furious&rdquo;; MSF staff dead now 17</span></div>
+          <div class="brief"><b>12 Swiss:</b> arms-export vote; polls back yes <span class="bsrc">&mdash; BBC</span></div>
+          <div class="brief"><b>13 Houthi:</b> threaten Saudi Red Sea ports <span class="bsrc">&mdash; Reuters</span></div>
+          <div class="brief"><b>14 Gaza:</b> MSF clinic strike kills 2 <span class="bsrc">&mdash; UN News</span><br><span class="b2">UN &ldquo;furious&rdquo;; MSF staff dead now 17</span></div>
           <div class="brief"><b>15 Kunar:</b> AP: 10 dead, 110 hurt; Reuters: 7, ~99</div>
-          <div class="brief"><b>16 Balochistan:</b> gunmen kill 11 coal miners</div>
-          <div class="brief"><b>17 Albania:</b> day 2 of clashes; 20 detained</div>
-          <div class="brief"><b>18 OPEC+:</b> no 2027 output target agreed</div>
-          <div class="brief"><b>19 US bank:</b> United Fidelity seized, $5.9bn</div>
-          <div class="brief"><b>20 Nvidia:</b> White House plays down security risk</div>
+          <div class="brief"><b>16 Balochistan:</b> gunmen kill 11 coal miners <span class="bsrc">&mdash; Reuters</span></div>
+          <div class="brief"><b>17 Albania:</b> day 2 of clashes; 20 detained <span class="bsrc">&mdash; AP</span></div>
+          <div class="brief"><b>18 OPEC+:</b> no 2027 output target agreed <span class="bsrc">&mdash; AP</span></div>
+          <div class="brief"><b>19 US bank:</b> United Fidelity seized, $5.9bn <span class="bsrc">&mdash; AP</span></div>
+          <div class="brief"><b>20 Nvidia:</b> White House plays down risk <span class="bsrc">&mdash; AP</span></div>
         </div>
         <div class="bcol">
-          <div class="brief"><b>21 F1:</b> Antonelli wins Qatar GP, Russell 2nd</div>
-          <div class="brief"><b>22 Davis Cup:</b> Italy beat Spain 2-1, 4th in a row</div>
-          <div class="brief"><b>23 Rugby:</b> France beat South Africa 40-34</div>
-          <div class="brief"><b>24 Football:</b> Arsenal 2-2 Man City; Timber leveller</div>
-          <div class="brief"><b>25 Copa:</b> Palmeiras beat Estudiantes 1-0<br><span class="b2">Sosa 52&prime;; fourth Libertadores title</span></div>
-          <div class="brief"><b>26 Chile:</b> 14 French athletes held at Atacama</div>
-          <div class="brief"><b>27 Google:</b> halts &lsquo;illegal&rsquo; AI centre in Belgium</div>
-          <div class="brief"><b>28 Shenzhou-23:</b> heads home with 3 astronauts</div>
-          <div class="brief"><b>29 Jordan:</b> church-attack death sentences upheld</div>
+          <div class="brief"><b>21 F1:</b> Antonelli wins Qatar GP, Russell 2nd <span class="bsrc">&mdash; BBC</span></div>
+          <div class="brief"><b>22 Davis Cup:</b> Italy beat Spain 2-1, 4th in a row <span class="bsrc">&mdash; BBC</span></div>
+          <div class="brief"><b>23 Rugby:</b> France beat South Africa 40-34 <span class="bsrc">&mdash; BBC</span></div>
+          <div class="brief"><b>24 Football:</b> Arsenal 2-2 Man City <span class="bsrc">&mdash; BBC</span></div>
+          <div class="brief"><b>25 Copa:</b> Palmeiras beat Estudiantes 1-0<br><span class="b2">Sosa 52&prime;; 4th Libertadores title &mdash; LiveScore</span></div>
+          <div class="brief"><b>26 Chile:</b> 14 French athletes held at Atacama <span class="bsrc">&mdash; BBC</span></div>
+          <div class="brief"><b>27 Google:</b> halts &lsquo;illegal&rsquo; AI centre in Belgium <span class="bsrc">&mdash; BBC</span></div>
+          <div class="brief"><b>28 Shenzhou-23:</b> heads home, 3 astronauts <span class="bsrc">&mdash; Reuters</span></div>
+          <div class="brief"><b>29 Jordan:</b> church death sentences upheld <span class="bsrc">&mdash; Reuters</span></div>
         </div>
         <div class="bcol">
-          <div class="brief"><b>30 Guatemala:</b> ex-colonel held over 1982 deaths</div>
-          <div class="brief"><b>31 Bukele:</b> warns Haitian gangs to surrender</div>
-          <div class="brief"><b>32 Victoria:</b> Labor routed; Coalition 49+ of 88 (projected)<br><span class="b2">12 years of Labor rule ends</span></div>
-          <div class="brief"><b>33 India:</b> plan to add ~50% Lok Sabha seats</div>
-          <div class="brief"><b>34 France:</b> slips into recession as polls loom</div>
-          <div class="brief"><b>35 Europe:</b> 8 nations urge Palestinian polls</div>
-          <div class="brief"><b>36 Albanese:</b> UN expert refused Costa Rica entry</div>
-          <div class="brief"><b>37 Thanksgiving:</b> US holiday travel ends in storms</div>
-          <div class="brief"><b>38 Black Friday:</b> US shoppers spend billions</div>
+          <div class="brief"><b>30 Guatemala:</b> colonel held over 1982 deaths <span class="bsrc">&mdash; Al Jazeera</span></div>
+          <div class="brief"><b>31 Bukele:</b> tells Haitian gangs: surrender <span class="bsrc">&mdash; Al Jazeera</span></div>
+          <div class="brief"><b>32 Victoria:</b> Labor routed; Coalition 49+ of 88<br><span class="b2">12 years of Labor rule ends &mdash; Al Jazeera</span></div>
+          <div class="brief"><b>33 India:</b> Lok Sabha seats plan +~50% <span class="bsrc">&mdash; Al Jazeera</span></div>
+          <div class="brief"><b>34 France:</b> slips into recession <span class="bsrc">&mdash; Al Jazeera</span></div>
+          <div class="brief"><b>35 Europe:</b> 8 nations urge PA polls <span class="bsrc">&mdash; Al Jazeera</span></div>
+          <div class="brief"><b>36 Albanese:</b> UN expert refused Costa Rica entry <span class="bsrc">&mdash; AP</span></div>
+          <div class="brief"><b>37 Thanksgiving:</b> holiday travel ends in storms <span class="bsrc">&mdash; AP</span></div>
+          <div class="brief"><b>38 Black Friday:</b> US shoppers spend billions <span class="bsrc">&mdash; AP</span></div>
         </div>
       </div>
     </div>
@@ -643,13 +698,13 @@
 
   <!-- DATE CHECK 955-995 -->
   <div class="datecheck">
-    <b class="t">DATE CHECK:</b> Left out, as first reported on Saturday 28 November: Macy&rsquo;s 100th parade, New York &middot; ITLOS rejects Argentina&rsquo;s Falklands oil bid. Not yet news on Sunday: Duterte&rsquo;s ICC trial opens Mon 30 Nov &middot; Eisenkot has until 6 Dec to form a government &middot; Shenzhou-23&rsquo;s landing &middot; OPEC+ 2027 quotas undecided. Claims are attributed to whoever made them.
+    <b class="t">DATE CHECK:</b> Every story above happened, or was first reported, on Sunday 29 November 2026 (any time zone). Left out, as first reported on Saturday 28 November: Macy&rsquo;s 100th parade, New York &middot; ITLOS rejects Argentina&rsquo;s Falklands oil bid. Not yet news on Sunday: Duterte&rsquo;s ICC trial opens Mon 30 Nov &middot; Eisenkot has until 6 Dec to form a government &middot; Shenzhou-23&rsquo;s landing &middot; OPEC+ 2027 quotas undecided. Claims are attributed to whoever made them.
   </div>
 
   <!-- Footer 1000-1020 -->
   <div class="footer">
-    <span>Reads at three sizes: the date and 3 leads at thumbnail size &middot; 11 pictures at half size &middot; all 38 stories at full size.</span>
-    <span>Sources: Reuters &middot; AP &middot; BBC &middot; Al Jazeera &middot; AFP &middot; UN News &middot; ATP Tour &middot; Xinhua</span>
+    <div><b>HOW SURE:</b> OFFICIAL an authority&rsquo;s own record &middot; CONFIRMED 2+ outlets &middot; REPORTED one outlet or witnesses &middot; CLAIM one side, unverified</div>
+    <div>All scenes drawn, not photos &middot; &asymp; approx. time &middot; *Spain seats provisional, ~92% counted &middot; Sources: Reuters &middot; AP &middot; BBC &middot; Al Jazeera &middot; AFP &middot; UN News &middot; ATP Tour &middot; Xinhua</div>
   </div>
 
 </div>
